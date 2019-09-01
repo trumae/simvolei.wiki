@@ -43,8 +43,6 @@ Agora vou tentar dar uma interpretada nos resultados. E possivelmente irei extra
 
 - Um time que tem 60% de chance de ganhar um ponto, ganha quase 100% das partidas. 
 - De 50% de chance de marcar um  ponto a 53% de chance, ocorre uma melhora muito grande da performance.
-- Se seu time eh o time de 47%, ele ganha, mais ou menos, 2 partidas em 10. Uma melhora de soh 3%
-no desempenho deixa os times equivalentes.
-- O contrario tambem vale, se seu time for equivalente a outro. Uma melhora de 3% faz com que ele ganhe 8 em cada 10
-partidas.
+- Se seu time eh o time de 47%, ele ganha, mais ou menos, 2 partidas em 10. Uma melhora de soh 3% no desempenho deixa os times equivalentes.
+- O contrario tambem vale, se seu time for equivalente a outro. Uma melhora de 3% faz com que ele ganhe 8 em cada 10 partidas.
 - Quanto a foto do inicio, Nao sei se o Bernadinho jah fez uma simulacao dessas ou algum outro modelo. Ele pode ter lido algo semelhante, mas independente disso, a percepcao dessa grandeza com certeza os bons tecnicos de voleyball teem.
