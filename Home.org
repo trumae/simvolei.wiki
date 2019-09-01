@@ -15,6 +15,8 @@ Usando as ferramentas que tinhamos, escrevemos uma simulacao de uma partida de v
 qual a chance dos times ganharem um ponto. Por exemplo, se a selecao brasileira tem 53% de chances de vencer um ponto, o adversario
 tem 47% de vence-lo.
 
+O codigo fonte esta [[https://github.com/trumae/simvolei][aqui]].
+
 Simulacao com esses parametros escrita, agora era so colocar os times pra jogaram varias vezes e ver os resultados. A tabela abaixo
 mostra os resultados para 100000 partidas, em cada caso.
 
