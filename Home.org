@@ -20,7 +20,7 @@ tem 47% de vence-lo.
 Simulacao com esses parametros escrita, agora era so colocar os times pra jogaram varias vezes e ver os resultados. A tabela abaixo
 mostra os resultados para 100000 partidas, em cada caso.
 
-| Chance t1(%) | Chance t2(%) | Vitorias t1 | perc t1 | Vitorias t2(%) | perc t2(%) |
+| Chance t1(%) | Chance t2(%) | Vitorias t1 | perc t1 | Vitorias t2    | perc t2(%) |
 |--------------+--------------+-------------+---------+----------------+------------|
 |           50 |           50 |       49882 | 49,88   |          50118 | 51,12      |
 |           51 |           49 |       60080 | 60,1    |          39920 | 40,9       |
@@ -33,4 +33,17 @@ mostra os resultados para 100000 partidas, em cada caso.
 |           65 |           35 |       99990 | 99,999  |             10 | 0,001      |
 |           70 |           30 |      100000 | 100     |              0 | 0          |
 
+Abaixo vai uma figurinha pra ajudar com os resultados. 
 
+[[https://raw.githubusercontent.com/trumae/simvolei/master/gnuplot/chart.png]]
+
+* Conclusoes
+
+Agora vou tentar dar uma interpretada nos resultados. E possivelmente irei extrapolar. :)
+
+- Um time que tem 60% de chance de ganhar um ponto, ganha quase 100% das partidas. 
+- De 50% de chance de marcar um  ponto a 53% de chance, ocorre uma melhora muito grande da performance.
+- Se seu time eh o time de 47%, ele ganha, mais ou menos, 2 partidas em 10. Uma melhora de soh 3%
+no desempenho deixa os times equivalentes.
+- O contrario tambem vale, se seu time for equivalente a outro. Uma melhora de 3% faz com que ele ganhe 8 em cada 10
+partidas.
