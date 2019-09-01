@@ -1,0 +1,36 @@
+[[https://raw.githubusercontent.com/trumae/simvolei/master/img/selecao.jpg]]
+
+https://raw.githubusercontent.com/trumae/simvolei/master/img/selecao.jpg]]
+
+* Introducao 
+
+Vamos lah. E pra comecar jah peco desculpas por nao acentuar as palavras. Nao to com paciencia pra configurar meu teclado. :(
+
+Em uma conversa com meu filho mais velho, eu estava tentando mostrar o quanto detalhes sao importantes nos jogos de voleyball. 
+Na conversa, eu me lembrei de um livro de divulgacao matematica. Esse livro era dividido em pequenas estorias sobre temas 
+matematicos diversos. Em uma dessas estorias, dois amigos, que sempre jogavam tenis juntos,  discutiam sobre o motivo de 
+um deles ganhar a grande maioria das partidas mesmo nao ganhando uma maioria tao grande de pontos. Resolvi procurar o 
+livro. Eu sabia que tinha uma copia em algum lugar. Mas enquanto procuravamos, resolvemos usar uma abordagem bem simples
+ pra mostrar se no voleyball seria semelhante.
+
+Usando as ferramentas que tinhamos, escrevemos uma simulacao de uma partida de volei. Os unicos parametros de entrada eram
+qual a chance dos times ganharem um ponto. Por exemplo, se a selecao brasileira tem 53% de chances de vencer um ponto, o adversario
+tem 47% de vence-lo.
+
+Simulacao com esses parametros escrita, agora era so colocar os times pra jogaram varias vezes e ver os resultados. A tabela abaixo
+mostra os resultados para 100000 partidas, em cada caso.
+
+| Chance t1(%) | Chance t2(%) | Vitorias t1 | perc t1 | Vitorias t2(%) | perc t2(%) |
+|--------------+--------------+-------------+---------+----------------+------------|
+|           50 |           50 |       49882 | 49,88   |          50118 | 51,12      |
+|           51 |           49 |       60080 | 60,1    |          39920 | 40,9       |
+|           52 |           48 |       69491 | 69,49   |          30509 | 30,51      |
+|           53 |           47 |       78028 | 78,03   |          21972 | 21,97      |
+|           54 |           46 |       84914 | 84,91   |          15086 | 19,09      |
+|           55 |           45 |       90156 | 90,16   |           9844 | 9,84       |
+|           57 |           43 |       96313 | 96,31   |           3687 | 3,60       |
+|           60 |           40 |       99480 | 99,48   |            520 | 0,52       |
+|           65 |           35 |       99990 | 99,999  |             10 | 0,001      |
+|           70 |           30 |      100000 | 100     |              0 | 0          |
+
+
