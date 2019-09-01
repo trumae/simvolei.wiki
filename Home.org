@@ -1,7 +1,5 @@
 [[https://raw.githubusercontent.com/trumae/simvolei/master/img/selecao.jpg]]
 
-https://raw.githubusercontent.com/trumae/simvolei/master/img/selecao.jpg]]
-
 * Introducao 
 
 Vamos lah. E pra comecar jah peco desculpas por nao acentuar as palavras. Nao to com paciencia pra configurar meu teclado. :(
@@ -46,3 +44,7 @@ Agora vou tentar dar uma interpretada nos resultados. E possivelmente irei extra
 - Se seu time eh o time de 47%, ele ganha, mais ou menos, 2 partidas em 10. Uma melhora de soh 3% no desempenho deixa os times equivalentes.
 - O contrario tambem vale, se seu time for equivalente a outro. Uma melhora de 3% faz com que ele ganhe 8 em cada 10 partidas.
 - Quanto a foto do inicio, Nao sei se o Bernadinho jah fez uma simulacao dessas ou algum outro modelo. Ele pode ter lido algo semelhante, mas independente disso, a percepcao dessa grandeza com certeza os bons tecnicos de voleyball teem.
+
+* Achei o livro
+
+Vou colocar um trechinho dele [[https://github.com/trumae/simvolei/raw/master/img/livro.pdf][aqui]]. A analise eh mais bonita que meu monte carlo, mas o resultado eh o mesmo.
